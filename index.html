@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="WOKRUSH — High-flame Indo-Chinese fast food chain. Sizzling wok bowls, smoky Hakka noodles, crispy dim sum & fast late-night delivery." />
+  <title>WOKRUSH — High-Flame Chinese Fast Food</title>
+
+  <!-- Google Fonts: Barlow Condensed (punchy QSR display) + Plus Jakarta Sans (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" as="image" href="assets/hero-wok.svg" type="image/svg+xml" fetchpriority="high" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="WOKRUSH Home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 12h18" />
+            <path d="M4.5 12a7.5 7.5 0 0 0 15 0" fill="currentColor" fill-opacity="0.22" />
+            <path d="M9 19.5h6" />
+            <path d="M12.5 12 18.5 5.5" />
+            <path d="M15.5 12 20.5 7.5" />
+            <path d="M7.5 9c0-1 .8-1.5.8-2.5" />
+            <path d="M10.5 8.5c0-1 .8-1.5.8-2.5" />
+          </svg>
+        </span>
+        <span class="brand-word">WOK<span>RUSH</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#combos">Combos</a>
+        <a href="#menu">Full Menu</a>
+        <a href="#outlets">Outlets</a>
+        <a href="#about">Why WOKRUSH</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Open order cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span>Bag</span>
+          <strong class="cart-count" id="cartCount">0</strong>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile / Tablet Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobileNavBackdrop" hidden></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+    <div class="drawer-head">
+      <span class="brand-word">WOK<span>RUSH</span></span>
+      <button class="drawer-close" id="menuClose" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#combos">Value Combos</a>
+      <a href="#menu">Order Menu</a>
+      <a href="#outlets">Find an Outlet</a>
+      <a href="#about">Our Kitchen</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <button class="btn btn-red btn-block" id="mobileOpenCartBtn">Open Order Bag (<span id="mobileCartCount">0</span>)</button>
+      <a href="tel:+919811122334" class="btn btn-outline-light btn-block">Call +91 98111 22334</a>
+      <p class="mobile-nav-meta">Open Daily · 11:30 AM – 1:00 AM<br />12 Outlets Across India</p>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- Bold Poster Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open Now Till 1:00 AM · Free Delivery Over ₹499
+          </div>
+          <h1>FIRED UP.<br /><span class="accent-gold">SERVED HOT.</span></h1>
+          <p class="hero-lead">
+            Smoky street-style Hakka noodles, fiery Schezwan bowls, and crispy dim sum — wok-tossed over blazing flame in 90 seconds flat.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-red btn-lg">Order Now</a>
+            <a href="#outlets" class="btn btn-outline-light btn-lg">Find an Outlet</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>12</strong>
+              <span>City Outlets</span>
+            </div>
+            <div>
+              <strong>22 min</strong>
+              <span>Avg Delivery</span>
+            </div>
+            <div>
+              <strong>4.7 ★</strong>
+              <span>18k+ Orders</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-wok.svg"
+            alt="Stylized poster illustration of a sizzling wok over high flames tossing noodles and chili"
+            width="900"
+            height="760"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- High-Energy Promo Ticker -->
+    <div class="ticker" aria-label="Promotions">
+      <div class="ticker-track">
+        <span>WOK-TOSSED IN 90 SECONDS</span>
+        <span class="star">★</span>
+        <span>FREE DELIVERY OVER ₹499</span>
+        <span class="star">★</span>
+        <span>LATE NIGHT TILL 1:00 AM</span>
+        <span class="star">★</span>
+        <span>USE CODE WOK100 (DEMO)</span>
+        <span class="star">★</span>
+        <span>WOK-TOSSED IN 90 SECONDS</span>
+        <span class="star">★</span>
+        <span>FREE DELIVERY OVER ₹499</span>
+        <span class="star">★</span>
+        <span>LATE NIGHT TILL 1:00 AM</span>
+        <span class="star">★</span>
+        <span>USE CODE WOK100 (DEMO)</span>
+      </div>
+    </div>
+
+    <!-- Value Combos Section -->
+    <section class="section combos-section" id="combos">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <span class="section-kicker">Best Sellers</span>
+            <h2>Value Wok Combos</h2>
+          </div>
+          <p class="section-note">Hot, filling, and built to hit every craving — add straight to your bag in one tap.</p>
+        </div>
+
+        <div class="combos-grid">
+          <article class="combo-card reveal">
+            <img src="assets/combo-solo.svg" alt="Solo Wok Box illustration" width="600" height="420" loading="lazy" decoding="async" />
+            <div class="combo-body">
+              <div class="combo-top">
+                <span class="badge-tag">Most Ordered</span>
+                <span class="price-big">₹299</span>
+              </div>
+              <h3>Solo Wok Box</h3>
+              <p>Choice of Burnt Garlic Noodles or Fried Rice + Crispy Manchurian + Chilled Lime Soda.</p>
+              <button class="btn btn-red btn-block" data-add-item="solo-combo">+ Add Combo</button>
+            </div>
+          </article>
+
+          <article class="combo-card featured reveal">
+            <img src="assets/combo-duo.svg" alt="Duo Dim Sum Feast illustration" width="600" height="420" loading="lazy" decoding="async" />
+            <div class="combo-body">
+              <div class="combo-top">
+                <span class="badge-tag gold">Save ₹140</span>
+                <span class="price-big">₹599</span>
+              </div>
+              <h3>Duo Street Feast</h3>
+              <p>2 Mains (Noodles/Rice) + 6-pc Steaming Dim Sum Basket + Chili Garlic Dip + 2 Drinks.</p>
+              <button class="btn btn-dark btn-block" data-add-item="duo-combo">+ Add Combo</button>
+            </div>
+          </article>
+
+          <article class="combo-card reveal">
+            <img src="assets/combo-squad.svg" alt="Squad Wok Bucket illustration" width="600" height="420" loading="lazy" decoding="async" />
+            <div class="combo-body">
+              <div class="combo-top">
+                <span class="badge-tag">Serves 4</span>
+                <span class="price-big">₹1,099</span>
+              </div>
+              <h3>Squad Wok Bucket</h3>
+              <p>3 Giant Wok Bowls + Crispy Honey Chili Potato + 8-pc Spring Rolls + 4 Cold Drinks.</p>
+              <button class="btn btn-red btn-block" data-add-item="squad-combo">+ Add Combo</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <span class="section-kicker dark">Order Online</span>
+            <h2>The Wok Menu</h2>
+          </div>
+
+          <label class="veg-toggle">
+            <input type="checkbox" id="vegOnlyToggle" />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-label">Veg Only</span>
+          </label>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="filter-chips" role="tablist" aria-label="Menu categories">
+          <button class="chip active" role="tab" aria-selected="true" data-filter="all">All Dishes</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="bowls">Wok Bowls</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="noodles">Noodles &amp; Rice</button>
+          <button class="chip" role="tab" aria-selected="false" data-filter="starters">Dim Sum &amp; Starters</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Why WOKRUSH Strip -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="section-kicker">Our Kitchen</span>
+          <h2>Street Soul. Modern Speed.</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card reveal">
+            <span class="p-num">01</span>
+            <h3>Real Wok Hei</h3>
+            <p>High-BTU carbon-steel burners lock in that unmistakable smoky char on every grain and noodle strand.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="p-num">02</span>
+            <h3>House Chili Oils</h3>
+            <p>We slow-infuse Sichuan peppercorns, toasted garlic, and Guntur red chilies fresh in our central kitchen.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="p-num">03</span>
+            <h3>Zero Soggy Boxes</h3>
+            <p>Vented kraft bowls keep crispy dishes crunchy from the wok to your doorstep in 22 minutes average.</p>
+          </div>
+          <div class="pillar-card reveal">
+            <span class="p-num">04</span>
+            <h3>Late-Night Ready</h3>
+            <p>Every outlet runs full flame till 1:00 AM — perfect for post-shift dinners, game nights, and study runs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outlets Finder -->
+    <section class="section outlets-section" id="outlets">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <span class="section-kicker dark">12 Locations</span>
+            <h2>Find Your Nearest Wok</h2>
+          </div>
+          <div class="city-tabs" role="tablist" aria-label="Select city">
+            <button class="city-tab active" role="tab" aria-selected="true" data-city="mumbai">Mumbai</button>
+            <button class="city-tab" role="tab" aria-selected="false" data-city="bengaluru">Bengaluru</button>
+            <button class="city-tab" role="tab" aria-selected="false" data-city="delhi">Delhi NCR</button>
+            <button class="city-tab" role="tab" aria-selected="false" data-city="pune">Pune</button>
+          </div>
+        </div>
+
+        <div class="outlets-grid" id="outletsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-word footer-brand">WOK<span>RUSH</span></span>
+        <p class="footer-about">High-flame Indo-Chinese fast food engineered for big flavor, late nights, and zero wait.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#combos">Value Combos</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#outlets">Outlets</a></li>
+          <li><a href="#about">Our Kitchen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours &amp; Orders</h4>
+        <p>Mon – Sun: 11:30 AM – 1:00 AM<br />Order Hotline: <a href="tel:+919811122334">+91 98111 22334</a><br /><a href="mailto:hey@wokrush.example">hey@wokrush.example</a></p>
+      </div>
+      <div>
+        <h4>Franchise &amp; Bulk</h4>
+        <p>Party trays, college fests &amp; corporate lunches available with 24h notice.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2027</span> WOKRUSH Foods. Portfolio demo concept.</p>
+      <div class="footer-socials">
+        <a href="#top">Instagram</a>
+        <a href="#menu">Order Direct</a>
+        <a href="#outlets">Outlets</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Cart Bar -->
+  <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <div>
+      <strong id="barItemCount">0 items</strong>
+      <span id="barSubtotal">₹0</span>
+    </div>
+    <button class="btn btn-gold btn-sm" id="barOpenCartBtn">View Bag →</button>
+  </div>
+
+  <!-- Slide-Out Order Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Order bag" hidden>
+    <div class="drawer-head">
+      <div>
+        <h2>Your Order Bag</h2>
+        <span class="cart-sub" id="cartFreeDeliveryHint">Add ₹499 more for free delivery</span>
+      </div>
+      <button class="drawer-close dark" id="closeCartBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="cart-items-wrap" id="cartItemsWrap">
+      <div class="cart-empty" id="cartEmpty">
+        <p>Your bag is hungry.</p>
+        <span>Add a sizzling wok bowl or combo to get started.</span>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+
+    <div class="cart-summary" id="cartSummary" hidden>
+      <div class="summary-row"><span>Subtotal</span><strong id="sumSubtotal">₹0</strong></div>
+      <div class="summary-row"><span>Delivery Fee</span><strong id="sumDelivery">₹40</strong></div>
+      <div class="summary-row"><span>GST (5%)</span><strong id="sumTax">₹0</strong></div>
+      <div class="summary-row total"><span>To Pay</span><strong id="sumTotal">₹0</strong></div>
+      <button class="btn btn-red btn-block btn-lg" id="placeOrderBtn">Place Demo Order</button>
+      <p class="demo-note">Portfolio demo — no real charge or delivery is placed.</p>
+    </div>
+
+    <div class="order-success" id="orderSuccess" hidden>
+      <div class="success-badge">✓</div>
+      <h3>Fired up &amp; confirmed!</h3>
+      <p id="orderSuccessMsg"></p>
+      <button class="btn btn-dark btn-block" id="orderDoneBtn">Order More</button>
+    </div>
+  </aside>
+
+  <!-- Subtle Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

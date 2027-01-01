@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Steaming Dim Sum Basket illustration">
+  <rect width="600" height="420" fill="#211A14"/>
+  <circle cx="300" cy="215" r="155" fill="#F5B700" fill-opacity="0.22"/>
+  <!-- Bamboo steamer -->
+  <rect x="145" y="185" width="310" height="125" rx="18" fill="#C99A5B"/>
+  <rect x="145" y="255" width="310" height="16" fill="#A67A40"/>
+  <ellipse cx="300" cy="185" rx="155" ry="44" fill="#E3BC84" stroke="#9B6E36" stroke-width="6"/>
+  <ellipse cx="300" cy="185" rx="132" ry="33" fill="#4A3420"/>
+  <!-- Dumplings -->
+  <g fill="#FFF7E8" stroke="#E0C9A6" stroke-width="2">
+    <ellipse cx="240" cy="182" rx="34" ry="24"/>
+    <ellipse cx="305" cy="172" rx="34" ry="24"/>
+    <ellipse cx="362" cy="184" rx="34" ry="24"/>
+    <ellipse cx="272" cy="200" rx="32" ry="22"/>
+    <ellipse cx="332" cy="202" rx="32" ry="22"/>
+  </g>
+  <!-- Chili oil bowl -->
+  <ellipse cx="455" cy="322" rx="46" ry="20" fill="#E02B20"/>
+  <ellipse cx="455" cy="316" rx="36" ry="12" fill="#8C140E"/>
+  <!-- Steam wisps -->
+  <g stroke="#FFF9F0" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M245,126 Q232,102 248,76"/>
+    <path d="M300,118 Q287,94 303,68"/>
+    <path d="M355,126 Q342,102 358,76"/>
+  </g>
+</svg>

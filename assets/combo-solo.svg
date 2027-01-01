@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Sizzling Wok Bowl illustration">
+  <rect width="600" height="420" fill="#1F1917"/>
+  <circle cx="300" cy="215" r="155" fill="#E02B20" fill-opacity="0.22"/>
+  <!-- Bowl -->
+  <path d="M125,210 C125,318 205,360 300,360 C395,360 475,318 475,210 Z" fill="#E02B20"/>
+  <path d="M125,210 C125,250 205,270 300,270 C395,270 475,250 475,210 Z" fill="#B81F16"/>
+  <ellipse cx="300" cy="210" rx="175" ry="50" fill="#FFF3DC"/>
+  <ellipse cx="300" cy="210" rx="145" ry="38" fill="#D47024"/>
+  <!-- Noodles & rice texture -->
+  <g stroke="#F5B700" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M200,205 Q250,185 300,210 T400,205"/>
+    <path d="M220,222 Q270,198 320,224 T385,216" stroke="#FFE08A"/>
+  </g>
+  <g fill="#4ADE80">
+    <circle cx="245" cy="195" r="8"/>
+    <circle cx="330" cy="192" r="9"/>
+    <circle cx="362" cy="214" r="7"/>
+  </g>
+  <circle cx="285" cy="200" r="11" fill="#E02B20"/>
+  <!-- Steam -->
+  <g stroke="#FFF9F0" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M240,145 Q225,115 245,88"/>
+    <path d="M300,135 Q285,105 305,75"/>
+    <path d="M360,145 Q345,115 365,88"/>
+  </g>
+  <!-- Chopsticks -->
+  <line x1="490" y1="88" x2="310" y2="205" stroke="#D9B382" stroke-width="9" stroke-linecap="round"/>
+  <line x1="518" y1="112" x2="335" y2="215" stroke="#C49A6C" stroke-width="9" stroke-linecap="round"/>
+</svg>

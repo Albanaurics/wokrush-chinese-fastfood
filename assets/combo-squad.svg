@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Squad Wok Bucket illustration">
+  <rect width="600" height="420" fill="#1C1414"/>
+  <circle cx="300" cy="215" r="158" fill="#E02B20" fill-opacity="0.28"/>
+  <!-- Three takeout boxes -->
+  <g>
+    <polygon points="150,185 265,185 250,330 165,330" fill="#FFF9F0"/>
+    <rect x="148" y="175" width="119" height="16" fill="#F5B700"/>
+    <circle cx="207" cy="255" r="22" fill="#E02B20"/>
+
+    <polygon points="335,185 450,185 435,330 350,330" fill="#FFF9F0"/>
+    <rect x="333" y="175" width="119" height="16" fill="#F5B700"/>
+    <circle cx="392" cy="255" r="22" fill="#E02B20"/>
+
+    <polygon points="225,135 375,135 356,335 244,335" fill="#E02B20"/>
+    <polygon points="225,135 375,135 362,158 238,158" fill="#B81F16"/>
+    <rect x="258" y="210" width="84" height="32" rx="4" fill="#F5B700"/>
+    <text x="300" y="232" text-anchor="middle" fill="#111010" font-family="DM Sans, Arial, sans-serif" font-weight="800" font-size="16">FEAST</text>
+  </g>
+</svg>
